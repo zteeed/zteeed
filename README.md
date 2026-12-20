@@ -3,7 +3,8 @@
 <h3 align="center">Cloud Engineer - DevOps/SRE</h3>
 
 <p align="center">
-Kubernetes &nbsp;·&nbsp; Terraform &nbsp;·&nbsp; Observability &nbsp;·&nbsp; <a href="https://github.com/prometheus/prometheus/pulls?q=is%3Apr+author%3Azteeed+is%3Amerged">Prometheus Contributor</a>
+Kubernetes &nbsp;·&nbsp; Terraform &nbsp;·&nbsp; Observability<br/>
+<a href="https://github.com/prometheus/prometheus/issues?q=involves%3Azteeed">Prometheus Contributor</a> &nbsp;·&nbsp; US &amp; French Cloud Providers
 </p>
 
 ---
@@ -15,8 +16,8 @@ Kubernetes &nbsp;·&nbsp; Terraform &nbsp;·&nbsp; Observability &nbsp;·&nbsp; 
 <table>
   <tr>
     <td align="center"><kbd><b>Languages</b></kbd><br/><br/><img src="https://skillicons.dev/icons?i=py,bash,go&perline=2" height="110" alt="Python, Bash, Go" /></td>
-    <td align="center"><kbd><b>Cloud &amp; Infra</b></kbd><br/><br/><img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,aws,gcp,linux,githubactions,gitlab,jenkins&perline=5" height="110" alt="Kubernetes, Docker, Terraform, Ansible, AWS, Google Cloud, Linux, GitHub Actions, GitLab, Jenkins" /></td>
-    <td align="center"><kbd><b>Observability &amp; Data</b></kbd><br/><br/><img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,postgres,mysql,mongodb,redis&perline=4" height="110" alt="Prometheus, Grafana, Elasticsearch, PostgreSQL, MySQL, MongoDB, Redis" /></td>
+    <td align="center"><kbd><b>Cloud &amp; Infra</b></kbd><br/><br/><img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,linux,aws,gcp,githubactions,gitlab,jenkins&perline=5" height="110" alt="Kubernetes, Docker, Terraform, Ansible, Linux, AWS, Google Cloud, GitHub Actions, GitLab, Jenkins" /></td>
+    <td align="center"><kbd><b>Observability &amp; Data</b></kbd><br/><br/><img src="https://skillicons.dev/icons?i=prometheus,grafana,redis,postgres,mysql,mongodb,elasticsearch&perline=4" height="110" alt="Prometheus, Grafana, Redis, PostgreSQL, MySQL, MongoDB, Elasticsearch" /></td>
   </tr>
 </table>
 
