@@ -3,8 +3,8 @@
 <h3 align="center">Cloud Engineer - DevOps/SRE</h3>
 
 <p align="center">
-Kubernetes &nbsp;·&nbsp; Terraform &nbsp;·&nbsp; Observability<br/>
-<a href="https://github.com/prometheus/prometheus/issues?q=involves%3Azteeed">Prometheus Contributor</a> &nbsp;·&nbsp; US &amp; French Cloud Providers
+Kubernetes &nbsp;·&nbsp; Terraform &nbsp;·&nbsp; CI/CD &nbsp;·&nbsp; Observability<br/>
+<a href="https://github.com/prometheus/prometheus/issues?q=involves%3Azteeed">Prometheus Contributor</a> &nbsp;·&nbsp; US &amp; French Cloud Providers 🇺🇸 🇫🇷
 </p>
 
 ---
@@ -15,9 +15,9 @@ Kubernetes &nbsp;·&nbsp; Terraform &nbsp;·&nbsp; Observability<br/>
 
 <table>
   <tr>
-    <td align="center"><kbd><b>Languages</b></kbd><br/><br/><img src="https://skillicons.dev/icons?i=py,bash,go&perline=2" height="110" alt="Python, Bash, Go" /></td>
-    <td align="center"><kbd><b>Cloud &amp; Infra</b></kbd><br/><br/><img src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,ansible,linux,aws,gcp,githubactions,gitlab,jenkins&perline=5" height="110" alt="Kubernetes, Docker, Terraform, Ansible, Linux, AWS, Google Cloud, GitHub Actions, GitLab, Jenkins" /></td>
-    <td align="center"><kbd><b>Observability &amp; Data</b></kbd><br/><br/><img src="https://skillicons.dev/icons?i=prometheus,grafana,redis,postgres,mysql,mongodb,elasticsearch&perline=4" height="110" alt="Prometheus, Grafana, Redis, PostgreSQL, MySQL, MongoDB, Elasticsearch" /></td>
+    <td align="center"><kbd><b>Languages</b></kbd><br/><br/><img src="./stack-icons/languages.svg" height="110" alt="Python, Bash, Go" /></td>
+    <td align="center"><kbd><b>Cloud &amp; Infra</b></kbd><br/><br/><img src="./stack-icons/cloud-infra.svg" height="110" alt="Kubernetes, Docker, Terraform, Ansible, Linux, AWS, Google Cloud, GitHub Actions, GitLab, Jenkins" /></td>
+    <td align="center"><kbd><b>Observability &amp; Data</b></kbd><br/><br/><img src="./stack-icons/observability-data.svg" height="110" alt="Prometheus, Grafana, Redis, PostgreSQL, MySQL, MongoDB, Elasticsearch, Loki" /></td>
   </tr>
 </table>
 
@@ -38,5 +38,3 @@ Kubernetes &nbsp;·&nbsp; Terraform &nbsp;·&nbsp; Observability<br/>
 ---
 
 <p align="center"><a href="https://x.com/zteeed_"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zteeed/zteeed/main/social-icons/x-dark.png"><img src="./social-icons/x.png" height="45" alt="X"></picture></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/aurelien-duboc/"><img src="./social-icons/linkedin.png" height="45" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://www.duboc.xyz/about"><img src="./social-icons/web.png" height="45" alt="Website"></a></p>
-
-<p align="center">📫 <a href="mailto:aurelien@duboc.xyz">aurelien@duboc.xyz</a></p>
