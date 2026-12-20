@@ -17,7 +17,7 @@ Kubernetes &nbsp;·&nbsp; Terraform &nbsp;·&nbsp; CI/CD &nbsp;·&nbsp; Observab
   <tr>
     <td align="center"><kbd><b>Languages</b></kbd><br/><br/><img src="./stack-icons/languages.svg" height="110" alt="Python, Bash, Go" /></td>
     <td align="center"><kbd><b>Cloud &amp; Infra</b></kbd><br/><br/><img src="./stack-icons/cloud-infra.svg" height="110" alt="Kubernetes, Docker, Terraform, Ansible, Linux, AWS, Google Cloud, GitHub Actions, GitLab, Jenkins" /></td>
-    <td align="center"><kbd><b>Observability &amp; Data</b></kbd><br/><br/><img src="./stack-icons/observability-data.svg" height="110" alt="Prometheus, Grafana, Redis, PostgreSQL, MySQL, MongoDB, Elasticsearch, Loki" /></td>
+    <td align="center"><kbd><b>Observability &amp; Data</b></kbd><br/><br/><img src="./stack-icons/observability-data.svg" height="110" alt="Prometheus, Grafana, Loki, Redis, PostgreSQL, MySQL, MongoDB, Elasticsearch" /></td>
   </tr>
 </table>
 
